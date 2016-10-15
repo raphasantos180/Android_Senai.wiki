@@ -6,7 +6,7 @@ http://superlogica.com/6-metricas-gestao-para-saas/
 
 # Churn Rate
 ###O que é ?
-É a taxa ou índice de cancelamento de uma empresa.
+É a taxa ou índice de cancelamento de assinaturas de uma empresa.
 ###Como calcula ?
 Basta dividir a quantidade de cancelamentos mensais pelo número de clientes ativos em sua base.
 ###Exemplo: 
