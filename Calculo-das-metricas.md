@@ -9,7 +9,7 @@ http://superlogica.com/6-metricas-gestao-para-saas/
 Se alguem não entendeu, veja este link abaixo:<br />
 http://blog.ingagedigital.com.br/kpis-para-empresas-como-calcular
 
-Esqueça os outros links, só vejam este que todos vão entender:
+Esqueça os outros links, só vejam este que todos vão entender: <br />
 http://saasmetrics.co/monthly-recurring-revenue/
 
 #Lista das Metricas
